@@ -1,0 +1,326 @@
+1
+00:00:04,725 --> 00:00:09,364
+On a démarré le moteur principal, quatre,
+trois, deux,
+
+2
+00:00:23,398 --> 00:00:24,449
+Tu es un sale gars, Tom.
+
+3
+00:00:24,499 --> 00:00:27,290
+Regarde, Celia, il faut que nous suivions
+nos passions.
+
+4
+00:00:27,340 --> 00:00:30,621
+Tu as ton robotique, et moi je veux juste
+être incroyable dans l’espace.
+
+5
+00:00:30,682 --> 00:00:34,734
+Pourquoi ne pas admettre que tu es effrayé
+par ma main robotique ?
+
+6
+00:00:34,784 --> 00:00:35,734
+Je ne suis pas effrayé par...
+
+7
+00:00:35,784 --> 00:00:36,684
+C’est...
+
+8
+00:00:37,665 --> 00:00:38,676
+D’accord, d’accord.
+
+9
+00:00:38,726 --> 00:00:39,466
+Je suis effrayé.
+
+10
+00:00:39,486 --> 00:00:41,226
+J’ai des cauchemars où je suis poursuivi
+
+11
+00:00:41,226 --> 00:00:42,498
+par ces grandes griffes robotiques.
+
+12
+00:00:42,548 --> 00:00:44,028
+Oh, bah, c’est rien, Tom.
+
+13
+00:00:44,329 --> 00:00:45,589
+On est fini.
+
+14
+00:00:50,125 --> 00:00:54,079
+La mémoire de Robot s’est synchronisée et
+verrouillée.
+
+15
+00:01:57,740 --> 00:01:59,161
+Pourquoi ne pas être en bas ?
+
+16
+00:02:11,390 --> 00:02:13,411
+J’ai entendu vous parler la nuit dernière.
+
+17
+00:02:16,493 --> 00:02:18,234
+Ce n’est pas ma faute, vous savez ?
+
+18
+00:03:11,453 --> 00:03:11,993
+Êtes-vous prêt ?
+
+19
+00:03:12,013 --> 00:03:13,564
+Bien sûr que vous êtes prêt.
+
+20
+00:03:13,614 --> 00:03:15,215
+Vous êtes une star.
+
+21
+00:03:17,197 --> 00:03:18,797
+Comment va ça, Barley ?
+
+22
+00:03:18,878 --> 00:03:21,019
+On devrait avoir environ dix minutes.
+
+23
+00:03:21,800 --> 00:03:23,340
+Eh bien, c’est parfait.
+
+24
+00:03:23,581 --> 00:03:25,141
+On est seulement un.
+
+25
+00:03:25,342 --> 00:03:26,533
+Tous les systèmes sont en marche.
+
+26
+00:03:26,583 --> 00:03:27,994
+Oui, vous, allez.
+
+27
+00:03:28,044 --> 00:03:29,184
+Allez.
+
+28
+00:03:29,945 --> 00:03:30,836
+Déplacez-vous.
+
+29
+00:03:30,886 --> 00:03:31,726
+Allez, allez, allez.
+
+30
+00:03:31,746 --> 00:03:33,577
+J’adore ça.
+
+31
+00:03:33,627 --> 00:03:34,588
+Allez.
+
+32
+00:03:42,922 --> 00:03:44,461
+C’est joli.
+
+33
+00:03:44,703 --> 00:03:45,613
+Rien à craindre.
+
+34
+00:03:45,663 --> 00:03:46,563
+Tom !
+
+35
+00:03:50,746 --> 00:03:53,367
+Tom, là elle est.
+
+36
+00:03:53,708 --> 00:03:56,789
+Maintenant, vous l’aimez.
+
+37
+00:03:57,510 --> 00:03:59,024
+C’est votre passion.
+
+38
+00:03:59,771 --> 00:04:01,131
+Sois doux avec elle.
+
+39
+00:04:01,552 --> 00:04:02,672
+Sois honnête.
+
+40
+00:04:03,733 --> 00:04:04,813
+Sois doux.
+
+41
+00:04:05,614 --> 00:04:08,455
+Rappelle-lui ce que signifie l’amour.
+
+42
+00:04:52,762 --> 00:04:54,014
+Et...
+
+43
+00:04:54,515 --> 00:04:55,595
+Action !
+
+44
+00:04:56,777 --> 00:04:58,958
+Survol de mémoire en cours !
+
+45
+00:04:59,279 --> 00:05:01,140
+Tu es un sale type, John !
+
+46
+00:05:02,341 --> 00:05:03,602
+Oh, je suis désolé !
+
+47
+00:05:03,782 --> 00:05:04,683
+Désolé.
+
+48
+00:05:16,022 --> 00:05:20,705
+Regarde, Celia, il faut suivre nos
+passions.
+
+49
+00:05:21,405 --> 00:05:28,229
+Tu as ton robotique, et moi je veux juste
+être incroyable dans l’espace.
+
+50
+00:05:38,560 --> 00:05:40,308
+Prends-la en main.
+
+51
+00:05:40,358 --> 00:05:41,058
+Deux minutes à la fin.
+
+52
+00:05:41,078 --> 00:05:42,439
+Deux minutes.
+
+53
+00:05:42,459 --> 00:05:44,380
+Accélère-la, garde.
+
+54
+00:05:47,057 --> 00:05:50,518
+Pourquoi ne pas admettre que tu es effrayé
+par ma main robotique ?
+
+55
+00:05:56,901 --> 00:05:59,577
+Écoute, Celia, j’étais jeune et un con,
+mais
+
+56
+00:05:59,577 --> 00:06:03,523
+il n’y a pas de raison de détruire le
+monde.
+
+57
+00:06:05,084 --> 00:06:06,384
+Pourquoi elle fait ça ?
+
+58
+00:06:07,124 --> 00:06:09,045
+On l’a déjà essayé.
+
+59
+00:06:22,685 --> 00:06:23,515
+Non !
+
+60
+00:06:23,565 --> 00:06:25,536
+Tu as brisé mon cœur.
+
+61
+00:06:25,586 --> 00:06:27,107
+Je le sais.
+
+62
+00:06:27,187 --> 00:06:29,388
+Tu as oublié que je suis sur Terre.
+
+63
+00:06:29,448 --> 00:06:30,559
+Je sais.
+
+64
+00:06:30,609 --> 00:06:32,129
+Je devrais juste te broyer.
+
+65
+00:06:32,169 --> 00:06:33,069
+Je suis...
+
+66
+00:06:43,355 --> 00:06:46,256
+Je suis désolée.
+
+67
+00:06:50,383 --> 00:06:51,603
+Bon ad-lib.
+
+68
+00:06:59,307 --> 00:07:00,605
+Ce n'est pas ma faute !
+
+69
+00:07:02,366 --> 00:07:03,366
+Cette fois.
+
+70
+00:07:03,926 --> 00:07:07,097
+Calmez-vous sur set.
+
+71
+00:07:07,147 --> 00:07:10,538
+On est hors du temps, on est hors du temps
+!
+
+72
+00:07:10,588 --> 00:07:10,888
+Non !
+
+73
+00:07:10,848 --> 00:07:11,748
+Non !
+
+74
+00:08:24,957 --> 00:08:28,879
+À 90 %, capitaine, on doit aborter
+
+75
+00:08:39,224 --> 00:08:40,944
+Le monde s'est changé, Celia
+
+76
+00:08:55,602 --> 00:08:56,598
+Toi
+
+77
+00:09:19,259 --> 00:09:24,041
+Tu sais, il y a une leçon à tirer de ça
+
+78
+00:09:26,038 --> 00:09:27,363
+Pour les gamblers.
+
+79
+00:11:04,713 --> 00:11:05,073
+Au revoir.

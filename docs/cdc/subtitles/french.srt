@@ -1,0 +1,234 @@
+1
+00:00:05,983 --> 00:00:08,319
+Bonjour, je suis Chesley Richards,
+directeur adjoint
+
+2
+00:00:08,319 --> 00:00:11,588
+des services scientifiques de santé
+publique du CDC.
+
+3
+00:00:11,729 --> 00:00:13,572
+Merci d’être ici aujourd’hui pour les
+Conversations
+
+4
+00:00:13,572 --> 00:00:15,683
+sur la surveillance en santé publique.
+
+5
+00:00:15,733 --> 00:00:18,698
+Je suis accompagné aujourd’hui par le Dr
+Michael Iademarco,
+
+6
+00:00:18,698 --> 00:00:20,674
+directeur du Centre de surveillance,
+d’épidémiologie
+
+7
+00:00:20,674 --> 00:00:23,490
+et de services de laboratoire du CDC.
+
+8
+00:00:23,540 --> 00:00:24,451
+Bienvenue, Michael.
+
+9
+00:00:24,501 --> 00:00:25,502
+Bonjour, Dr Richards.
+
+10
+00:00:25,542 --> 00:00:26,432
+Merci.
+
+11
+00:00:26,482 --> 00:00:28,454
+Quel est votre rôle au CDC ?
+
+12
+00:00:28,504 --> 00:00:32,383
+Dans notre centre, nous accueillons et
+soutenons plus de 50
+
+13
+00:00:32,383 --> 00:00:36,261
+services scientifiques en faveur de la
+mission des autres programmes
+
+14
+00:00:36,261 --> 00:00:39,942
+du CDC et de leurs partenaires en santé
+publique.
+
+15
+00:00:39,992 --> 00:00:42,064
+Et la surveillance est l’une des plus
+importantes.
+
+16
+00:00:42,114 --> 00:00:44,149
+Comment avez-vous commencé à vous
+intéresser à la surveillance ?
+
+17
+00:00:44,199 --> 00:00:47,370
+Eh bien, il y a 18 ans, lorsque j’ai
+rejoint le CDC, la
+
+18
+00:00:47,370 --> 00:00:49,077
+surveillance était une grande partie de
+l’élimination
+
+19
+00:00:49,077 --> 00:00:51,628
+de la tuberculose, lorsque j’ai commencé à
+travailler.
+
+20
+00:00:51,729 --> 00:00:54,461
+Et afin de surveiller les tendances liées
+à la reprise dans
+
+21
+00:00:54,461 --> 00:00:56,944
+les années 90, il était essentiel de
+suivre la baisse
+
+22
+00:00:56,944 --> 00:00:59,685
+de la tuberculose au cours des deux
+dernières décennies.
+
+23
+00:00:59,735 --> 00:01:00,165
+Incroyable.
+
+24
+00:01:00,215 --> 00:01:03,106
+Quels sont certains des défis que vous
+rencontrez dans la surveillance ?
+
+25
+00:01:03,156 --> 00:01:05,097
+Certains des défis que nous rencontrons
+dans la surveillance
+
+26
+00:01:05,097 --> 00:01:07,508
+sont liés à la réforme des soins de santé.
+
+27
+00:01:07,558 --> 00:01:12,544
+Avec le passage aux dossiers de santé
+électroniques, les systèmes de
+surveillance
+
+28
+00:01:12,544 --> 00:01:16,283
+en santé publique doivent évoluer et
+s’adapter pour recueillir
+
+29
+00:01:16,283 --> 00:01:20,152
+les informations d’une manière nouvelle et
+les analyser différemment.
+
+30
+00:01:20,202 --> 00:01:22,876
+S’adapter aux changements technologiques,
+suivre l’évolution des
+
+31
+00:01:22,876 --> 00:01:26,314
+soins de santé, et modifier l’orientation
+des personnes en
+
+32
+00:01:26,314 --> 00:01:29,752
+termes de ressources, de compréhension ou
+de connaissances est
+
+33
+00:01:29,752 --> 00:01:33,118
+l’un des principaux défis pour améliorer
+la surveillance.
+
+34
+00:01:33,168 --> 00:01:33,598
+Incroyable.
+
+35
+00:01:33,648 --> 00:01:35,796
+On dirait pourtant qu’il y a de vraies
+opportunités
+
+36
+00:01:35,796 --> 00:01:37,060
+avec certains de ces changements.
+
+37
+00:01:37,110 --> 00:01:39,702
+Oui, je suis certain qu’il y a des
+opportunités.
+
+38
+00:01:39,752 --> 00:01:43,843
+Avec le passage aux échanges de données
+électroniques, il y a des
+
+39
+00:01:43,843 --> 00:01:46,570
+opportunités de raccourcir la notification
+des conditions importantes
+
+40
+00:01:46,570 --> 00:01:50,088
+afin que la santé publique puisse réagir
+plus rapidement.
+
+41
+00:01:50,138 --> 00:01:53,978
+Et aussi il y a l’opportunité pour les
+données et
+
+42
+00:01:53,978 --> 00:01:56,882
+les actions résultantes d’être plus
+précises.
+
+43
+00:01:56,962 --> 00:01:58,754
+Mais pour y parvenir, nous devons faire
+que tout
+
+44
+00:01:58,754 --> 00:02:00,698
+le monde avance dans la même direction.
+
+45
+00:02:00,748 --> 00:02:02,381
+Eh bien, ça a l’air vraiment passionnant.
+
+46
+00:02:02,431 --> 00:02:03,462
+Oui, merci.
+
+47
+00:02:03,512 --> 00:02:05,145
+Merci d’être ici aujourd’hui, Michael.
+
+48
+00:02:05,195 --> 00:02:06,107
+De rien.
+
+49
+00:02:06,157 --> 00:02:08,793
+Et merci d’être ici pour cette session de
+Conversations
+
+50
+00:02:08,793 --> 00:02:10,844
+sur la surveillance de la santé publique.

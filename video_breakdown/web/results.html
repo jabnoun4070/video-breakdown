@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video breakdown</title>
+<style>/*THEME*/
+/*PLAYER_CSS*/</style>
+</head>
+<body><main>
+<a id="home" hidden></a>
+<header><div><h1 id="title"></h1><p class="soft" id="facts"></p></div>
+<details class="menu" id="files"><summary class="button">Files</summary><nav id="fileList" aria-label="Result files"></nav></details></header>
+<p id="notes" hidden></p>
+<div id="work">
+  <section id="left">
+    <div id="stage"><video id="video" playsinline preload="metadata"></video><canvas id="boxes" aria-hidden="true"></canvas>
+      <div id="hud" hidden><div class="id"><img id="hudFace" alt="" hidden><div><b id="hudWho"></b><span id="hudAge" class="soft"></span></div></div><span class="feel"><i class="key" id="hudKey"></i><span id="hudFeel"></span></span><div class="meter" id="meter"></div></div>
+      <div id="place" hidden><b id="placeTitle"></b><span id="placeAbout"></span></div>
+      <div id="caption" hidden><div id="line1"></div><div id="line2" dir="auto"></div></div>
+      <div id="missing" hidden><p>The video is not next to this page.</p><label class="button">Choose the video<input type="file" accept="video/*" class="sr" id="local"></label></div></div>
+    <div class="bar"><button id="play" class="main">Play</button><span id="clock"></span>
+      <select id="mode" aria-label="What to play"></select>
+      <select id="speed" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+      <button id="full" class="push">Full screen</button></div>
+    <div class="bar" id="layers"><button data-layer="faces" aria-pressed="true">People</button><button data-layer="objects" aria-pressed="false">Objects</button><button data-layer="info" aria-pressed="true">Emotions</button><button data-layer="place" aria-pressed="false">Scene</button>
+      <select id="subs" aria-label="Subtitles"></select></div>
+    <canvas id="overview" role="img" aria-label="The whole video. Click to move the timeline below."></canvas>
+    <canvas id="lanes" role="img" aria-label="Timeline of scenes, speakers and sounds. The lists beside it show the same things."></canvas>
+    <div class="bar"><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="fit">Whole video</button><button id="follow" aria-pressed="true">Follow playback</button></div>
+    <div id="legend" class="small"></div>
+  </section>
+  <section id="side">
+    <input id="search" type="search" placeholder="Search words, scenes, objects, text on screen" aria-label="Search everything in the video">
+    <div id="tabs" role="tablist"></div>
+    <div id="found" class="pane" hidden></div>
+    <div id="lines" class="pane" role="tabpanel">
+      <div id="filters"><select id="bySpeaker" aria-label="Speaker"><option value="">All speakers</option></select><select id="byEmotion" aria-label="Emotion"><option value="">All emotions</option></select><select id="bySound" aria-label="Sound"><option value="">With or without sounds</option></select><button id="correct" aria-pressed="false">Correct</button></div>
+      <div id="fixing" hidden><p class="small soft">Pick the right emotion or speaker, and edit the text. Keys: 1 to 7 set the emotion of the current line, Enter marks it as right. Your work is kept in this browser.</p><div class="progress"><i id="done"></i></div><p class="small" id="doneText"></p><div class="bar tight"><button data-save="csv">Save CSV</button><button data-save="json">Save corrections</button><button data-save="srt">Save subtitles</button><label class="button">Load corrections<input type="file" accept=".json" class="sr" id="load"></label></div><div id="agreement"></div></div>
+      <span id="count" class="soft small" aria-live="polite"></span><div id="rows"></div></div>
+    <div id="scenes" class="pane" role="tabpanel" hidden></div>
+    <div id="cast" class="pane" role="tabpanel" hidden></div>
+    <div id="things" class="pane" role="tabpanel" hidden></div>
+    <div id="models" class="pane" role="tabpanel" hidden></div>
+    <div id="ask" class="pane" role="tabpanel" hidden><p class="soft small" id="askNote"></p><div id="talk"></div><form id="askForm"><textarea id="question" rows="2" placeholder="What are they talking about here?" aria-label="Your question"></textarea><div class="bar tight"><label class="check"><input type="checkbox" id="askHere" checked> Look at the current moment</label><button class="main push" id="askGo">Ask</button></div></form></div>
+  </section>
+</div>
+<div id="stats">
+  <section><h2>Emotions of each speaker</h2><p class="soft small">Share of that person's speaking time</p><div id="people"></div></section>
+  <section><h2>Emotions through the video</h2><p class="soft small" id="moodNote"></p><canvas id="mood" role="img"></canvas></section>
+  <section class="wide"><h2>Speakers</h2><p class="soft small" id="guess" hidden>Age and gender are estimated from the voice. The age is often wrong by 7 to 11 years.</p><div class="scroll"><table><thead><tr><th>Speaker</th><th data-guess>Estimated age</th><th data-guess>Estimated gender</th><th>Speaking time</th><th>Share</th><th>Turns</th><th>Sentences</th><th>Words per minute</th><th>Uncertain</th></tr></thead><tbody id="table"></tbody></table></div></section>
+  <section class="wide" id="heardBox"><h2>Sounds</h2><p class="soft small">Choose one to see where it happens</p><div id="heard" class="chips"></div></section>
+  <section class="wide" id="facesBox"><h2>Every face</h2><p class="soft small" id="facesNote"></p><div id="gallery"></div></section>
+</div>
+</main><div id="tip" hidden></div><div id="toast" role="status" hidden></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>/*PLAYER_JS*/</script></body></html>

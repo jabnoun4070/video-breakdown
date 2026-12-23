@@ -1,0 +1,6 @@
+﻿speaker,name,speaking_seconds,speaking_share,turns,sentences,words_per_minute,estimated_age,age_from,age_to,estimated_gender,gender_score,sounds,share_neutral,share_happiness,share_surprise,share_sadness,share_fear,share_disgust,share_anger,share_uncertain
+Speaker 1,,42.26,0.3771,12,35,157.6,,,,,,,0.6513,0.0701,0.0166,0.0071,0.0,0.0,0.0591,0.1958
+Speaker 2,,29.74,0.2654,7,13,179.6,,,,,,,0.2853,0.0,0.0,0.0222,0.1252,0.0,0.0,0.5673
+Speaker 3,,15.96,0.1424,7,9,191.7,,,,,,,0.0,0.0,0.0,0.2658,0.0,0.0,0.5027,0.2315
+Speaker 4,,17.38,0.1551,5,12,179.5,,,,,,,0.3221,0.0,0.0,0.0657,0.0,0.0,0.0,0.6122
+Speaker 5,,6.72,0.06,3,8,214.2,,,,,,,0.6726,0.1785,0.0,0.0,0.0,0.0,0.0,0.1489

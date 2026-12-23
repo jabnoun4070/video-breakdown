@@ -1,0 +1,3 @@
+﻿speaker,name,speaking_seconds,speaking_share,turns,sentences,words_per_minute,estimated_age,age_from,age_to,estimated_gender,gender_score,sounds,share_neutral,share_happiness,share_surprise,share_sadness,share_fear,share_disgust,share_anger,share_uncertain
+Speaker 1,Chesley Richards,33.89,0.2969,8,13,191.2,,,,,,,0.9545,0.0455,0.0,0.0,0.0,0.0,0.0,0.0
+Speaker 2,Michael F. Iademarco,80.28,0.7031,7,15,175.6,,,,,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

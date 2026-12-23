@@ -1,0 +1,19 @@
+:root{color-scheme:dark;--page:#171b2a;--panel:#20263a;--raised:#2a3149;--line:#3b445f;--text:#eef1f8;--soft:#aab3ca;--ice:#cfe0ff;--bad:#ff9c9c;
+--Surprise:#d05ac8;--Happiness:#d28e05;--Neutral:#8f98ad;--Sadness:#338ced;--Disgust:#0aac23;--Fear:#8a6cf0;--Anger:#e5484d}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+h1,h2,p{margin:0}
+h1{font-size:22px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+h2{font-size:16px;font-weight:600}
+button,input,select{font:inherit;color:inherit}
+button,.button{background:var(--raised);border:1px solid var(--line);border-radius:6px;padding:7px 13px;cursor:pointer;color:var(--text);text-decoration:none;display:inline-block;line-height:1.4}
+button:hover,.button:hover{border-color:var(--ice)}
+button[aria-pressed=true]{background:var(--ice);color:#171b2a;border-color:var(--ice)}
+.main{background:var(--ice);color:#171b2a;border-color:var(--ice);font-weight:600}
+input,select{background:var(--page);border:1px solid var(--line);border-radius:6px;padding:7px 10px;min-width:0}
+:focus-visible{outline:2px solid var(--ice);outline-offset:2px}
+a{color:var(--ice)}
+.soft{color:var(--soft)}
+.small{font-size:13px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

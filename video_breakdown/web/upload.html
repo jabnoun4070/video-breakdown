@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video breakdown</title>
+<style>/*THEME*/
+main{max-width:1040px;margin:0 auto;padding:36px 20px 80px;display:grid;gap:36px}
+header p{max-width:62ch;margin-top:6px}
+form{display:grid;gap:18px}
+#drop{border:2px dashed var(--line);border-radius:10px;padding:44px 20px;text-align:center;display:block;cursor:pointer;background:var(--panel)}
+#drop.over,#drop:hover{border-color:var(--ice)}
+#drop:focus-within{outline:2px solid var(--ice);outline-offset:2px}
+#drop strong{font-size:18px;display:block;font-weight:600;overflow-wrap:anywhere}
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:16px 20px}
+.fields label{display:grid;gap:5px;align-content:start}
+.fields .small{line-height:1.35}
+.checks{display:flex;flex-wrap:wrap;gap:8px 22px}
+.checks label{display:flex;gap:8px;align-items:center}
+fieldset{border:0;padding:0;margin:0}legend{padding:0;font-weight:600;margin-bottom:6px}
+#lists{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px 26px;margin-top:10px}
+.kind{display:grid;gap:7px;align-content:start}.kind>b{font-weight:600}
+.kind label{display:grid;grid-template-columns:auto 1fr;gap:0 9px;align-items:baseline}.kind label span:last-child{grid-column:2;line-height:1.35}
+.picks{display:flex;flex-wrap:wrap;gap:8px}.picks button{padding:4px 12px}
+summary{cursor:pointer;margin-bottom:14px;color:var(--ice)}
+#error{color:var(--bad)}
+.job{border-top:1px solid var(--line);padding:18px 0;display:grid;gap:10px}
+.top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.top strong{flex:1 1 220px;overflow-wrap:anywhere;font-weight:600}
+.steps{display:flex;gap:4px}
+.steps i{flex:1;height:7px;background:var(--raised);border-radius:3px;overflow:hidden}
+.steps b{display:block;height:100%;background:var(--ice)}
+.failed{color:var(--bad);overflow-wrap:anywhere}
+</style>
+</head>
+<body><main>
+<header><h1>Video breakdown</h1><p class="soft">Add a video. You get a player that knows who speaks, what they say and feel, what is on screen and where each scene starts, with subtitles, search and files for your own analysis.</p></header>
+<form id="form">
+  <label id="drop"><input id="file" type="file" class="sr"><strong id="chosen">Drop a video here, or choose one</strong><span class="soft" id="hint">Videos of 1 to 2 hours are fine</span></label>
+  <label id="pick" hidden>Or pick one from the videos folder <select id="video"><option value="">Choose a video</option></select></label>
+  <div class="checks">
+    <label><input type="checkbox" name="speech"> Transcript</label>
+    <label><input type="checkbox" name="diarize"> Speakers</label>
+    <label><input type="checkbox" name="emotions"> Emotions</label>
+    <label><input type="checkbox" name="profile"> Age and gender</label>
+    <label><input type="checkbox" name="sounds"> Sounds, such as [LAUGH]</label>
+    <label><input type="checkbox" name="faces"> Faces</label>
+    <label><input type="checkbox" name="people"> Same person after a cut, and who speaks</label>
+    <label><input type="checkbox" name="objects"> Objects</label>
+    <label><input type="checkbox" name="read_text"> Text on screen</label>
+    <label><input type="checkbox" name="describe"> Scenes, chapters and summary</label>
+  </div>
+  <p class="soft small" id="noWriter" hidden></p>
+  <fieldset id="languages"><legend>Translate the subtitles into</legend><div class="picks"></div></fieldset>
+  <details><summary>Choose the models</summary><p class="soft small">For emotions you can take several and switch between them in the player.</p><div id="lists"></div></details>
+  <p class="failed small" id="token" hidden>Finding speakers needs a Hugging Face token (HF_TOKEN), and none is set. Set it and restart, or turn off Speakers.</p>
+  <div class="fields">
+    <label>Number of speakers<input name="num_speakers" type="number" min="1" max="50" placeholder="Find automatically"><span class="soft small">Set it if you know it: it helps a lot</span></label>
+    <label>Names to spell right<input name="names" placeholder="Iademarco, CDC"><span class="soft small">Names and rare words, with commas</span></label>
+    <label>Voice cleaning<select name="clean_voice"><option value="music">Only where there is music</option><option value="all">Whole video</option><option value="off">Off</option></select><span class="soft small">Used for voice emotion, age and gender</span></label>
+    <label>Frames checked per second<input name="detect_fps" type="number" min="0.2" max="30" step="any"><span class="soft small">Higher follows faces more smoothly</span></label>
+    <label>Face images saved per second<input name="crop_fps" type="number" min="0" max="30" step="any"><span class="soft small">0 saves none</span></label>
+  </div>
+  <details><summary>Thresholds</summary><div class="checks" style="margin-bottom:16px"><label><input type="checkbox" name="transcribe_cleaned"> Write the transcript from the cleaned voice too. Try it only if loud music hides words: it often adds errors.</label></div><div class="fields">
+    <label>Strictness of the sounds<input name="sound_strictness" type="number" min="0.3" max="3" step="any"><span class="soft small">Below 1 finds more sounds, with more mistakes</span></label>
+    <label>Weight of the words<input name="text_weight" type="number" min="0" max="1" step="any"><span class="soft small">You can also move the weights in the player</span></label>
+    <label>Weight of the voice<input name="voice_weight" type="number" min="0" max="1" step="any"></label>
+    <label>Weight of the face<input name="face_weight" type="number" min="0" max="1" step="any"></label>
+    <label>Score an object needs<input name="object_score" type="number" min="0" max="1" step="any"></label>
+    <label>Wanted length of a scene, in seconds<input name="scene_seconds" type="number" min="5" max="600" step="any"></label>
+    <label>Uncertain below (0 to 1)<input name="uncertain_below" type="number" min="0" max="1" step="any"><span class="soft small">Weaker emotions are shown as uncertain</span></label>
+    <label>Smallest face, in pixels<input name="min_face" type="number" min="8" max="1000"></label>
+  </div></details>
+  <div class="top"><button class="main" id="go">Analyse video</button><span id="error" role="alert"></span></div>
+</form>
+<section><h2>Your videos</h2><div id="jobs" style="margin-top:10px"></div></section>
+</main>
+<script>
+const $=id=>document.getElementById(id),form=$('form'),PIECES=[8<<20,2<<20,1<<19];
+let info,file=null,busy=false,cards=new Map();
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+async function api(url,options){
+  let r;try{r=await fetch(url,options)}catch{throw Object.assign(Error('The server does not answer. Check that it is still running.'),{lost:true})}
+  if(!r.ok){let m=`The server answered ${r.status}`;try{m=(await r.json()).detail||m}catch{}throw Object.assign(Error(m),{lost:r.status>=500})}
+  return r.json()}
+const post=(url,body)=>api(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body||{})});
+function choose(f){file=f||null;$('chosen').textContent=f?f.name:'Drop a video here, or choose one';
+  $('hint').textContent=f?`${(f.size/1048576).toFixed(0)} MB`:'Videos of 1 to 2 hours are fine';if(f)$('video').value='';$('error').textContent=''}
+$('file').onchange=e=>choose(e.target.files[0]);
+$('video').onchange=e=>{if(e.target.value)choose(null)};
+for(const n of['dragover','drop','dragleave'])$('drop').addEventListener(n,e=>{e.preventDefault();$('drop').classList.toggle('over',n==='dragover');if(n==='drop')choose(e.dataTransfer.files[0])});
+function checks(){const s=form.speech.checked;form.people.disabled=!form.faces.checked;form.diarize.disabled=form.profile.disabled=form.clean_voice.disabled=form.transcribe_cleaned.disabled=!s;$('token').hidden=info.token||!s||!form.diarize.checked}
+function settings(){const out={translate_to:[...$('languages').querySelectorAll('[aria-pressed=true]')].map(b=>b.textContent).join(', ')};
+  for(const box of $('lists').children){const own=box.querySelector('input[type=text]'),on=[...box.querySelectorAll('input:checked')].map(i=>i.value);if(own.value.trim())box.dataset.several?on.push(own.value.trim()):on.splice(0,9,own.value.trim());
+    if(!on.length)throw Error(`Choose a model for: ${box.dataset.name}`);out[box.dataset.key]=on.join(', ')}
+  for(const i of form.elements){if(!i.name||i.dataset.list)continue;const d=info.settings[i.name];
+  out[i.name]=i.type==='checkbox'?i.checked:i.value===''?null:typeof d==='string'?i.value:+i.value}return out}
+async function upload(f){
+  const {id}=await post('/api/uploads',{name:f.name,size:f.size});
+  for(let at=0;at<f.size;){
+    $('go').textContent=`Uploading ${Math.floor(at/f.size*100)}%`;
+    for(let tries=0;;tries++){try{at=(await api(`/api/uploads/${id}?offset=${at}`,{method:'PUT',body:f.slice(at,at+PIECES[Math.min(tries,2)])})).received;break}
+      catch(e){if(!e.lost||tries>5)throw e;await new Promise(r=>setTimeout(r,1000*2**tries))}}}
+  return id}
+form.onsubmit=async e=>{e.preventDefault();if(busy)return;$('error').textContent='';
+  if(!file&&!$('video').value){$('error').textContent='Choose a video first';return}
+  if(!$('token').hidden){$('error').textContent='Turn off Speakers, or set HF_TOKEN and restart';return}
+  busy=true;try{const s=settings();
+    await post('/api/jobs',file?{upload:await upload(file),name:file.name,size:file.size,settings:s}:{video:$('video').value,settings:s});
+    choose(null);$('file').value='';await refresh()}
+  catch(x){$('error').textContent=x.message}
+  busy=false;$('go').textContent='Analyse video'};
+const act=f=>async()=>{try{await f();await refresh()}catch(x){$('error').textContent=x.message}};
+function card(j){
+  const c=el('article','job'),top=el('div','top');top.append(el('strong','',j.name));
+  if(j.state==='done'){const a=el('a','button main','Open results');a.href=`/files/${j.id}/result/timeline.html`;const z=el('a','button','Download all');z.href=`/api/jobs/${j.id}/zip`;top.append(a,z)}
+  if(j.state==='running'||j.state==='waiting'){const b=el('button','','Stop');b.onclick=act(()=>post(`/api/jobs/${j.id}/stop`));top.append(b)}
+  if(j.state==='stopped'||j.state==='failed'){const b=el('button','','Continue');b.onclick=act(()=>post(`/api/jobs/${j.id}/continue`));top.append(b)}
+  if(j.state!=='running'&&j.state!=='waiting'){const b=el('button','','Run with the settings above');b.onclick=act(()=>post(`/api/jobs/${j.id}/continue`,{settings:settings()}));top.append(b)}
+  if(j.state!=='running'){const b=el('button','','Delete');b.onclick=()=>{if(confirm(`Delete "${j.name}" and its results?`))act(()=>api(`/api/jobs/${j.id}`,{method:'DELETE'}))()};top.append(b)}
+  c.append(top);
+  if(j.state==='running'){const p=j.progress,bar=el('div','steps');
+    for(const s of j.steps){const t=el('i'),b=el('b');b.style.width=(p[s]||0)*100+'%';t.title=info.steps[s];t.append(b);bar.append(t)}
+    const now=j.steps.filter(s=>s in p&&p[s]<1).map(s=>`${info.steps[s]} ${Math.floor(p[s]*100)}%`);
+    c.append(bar,el('span','soft small',j.message||now.join(', ')||'Starting'))}
+  else if(j.state==='waiting')c.append(el('span','soft small','Waiting for its turn'));
+  else if(j.message)c.append(el('span',j.state==='failed'?'failed small':'soft small',j.message));
+  return c}
+async function refresh(){const list=await api('/api/jobs'),box=$('jobs'),seen=new Set();
+  if(!list.length){cards.clear();box.replaceChildren(el('p','soft','Videos you analyse will appear here.'));return}
+  const nodes=list.map(j=>{const key=JSON.stringify(j),old=cards.get(j.id);seen.add(j.id);if(old&&old.key===key)return old.node;const node=card(j);cards.set(j.id,{key,node});return node});
+  for(const id of cards.keys())if(!seen.has(id))cards.delete(id);
+  if(nodes.length!==box.children.length||nodes.some((n,i)=>n!==box.children[i]))box.replaceChildren(...nodes)}
+(async()=>{try{info=await api('/api/info')}catch(x){$('error').textContent=x.message;return}
+  for(const[k,v]of Object.entries(info.settings)){const i=form.elements[k];if(i)i.type==='checkbox'?i.checked=v:i.value=v??''}
+  if(info.no_language_model){$('noWriter').hidden=false;$('noWriter').textContent=info.no_language_model}
+  for(const l of info.languages){const b=el('button','',l);b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');$('languages').querySelector('.picks').append(b)}
+  for(const[k,m]of Object.entries(info.models)){const box=el('div','kind');box.dataset.key=k;box.dataset.name=m.name;if(m.several)box.dataset.several='1';box.append(el('b','',m.name));
+    for(const[id,name,note]of m.list){const l=el('label'),i=el('input');i.type=m.several?'checkbox':'radio';i.name='list_'+k;i.dataset.list='1';i.value=id;i.checked=info.settings[k]===id;l.append(i,el('span','',name));if(note)l.append(el('span','soft small',note));box.append(l)}
+    const own=el('input');own.type='text';own.dataset.list='1';own.name='own_'+k;own.placeholder='Another Hugging Face model: author/name';own.setAttribute('aria-label',`Another model for: ${m.name}`);if(k==='detector')own.hidden=true;box.append(own);$('lists').append(box)}
+  $('file').accept=info.types.join(',')+',video/*';
+  if(info.videos.length){$('pick').hidden=false;for(const v of info.videos)$('video').add(new Option(v,v))}
+  form.addEventListener('change',checks);checks();
+  const loop=async()=>{try{await refresh()}catch{}setTimeout(loop,1500)};loop()})();
+</script></body></html>

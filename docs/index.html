@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video breakdown, by Jihed Jabnoun</title>
+<meta name="description" content="A video player and annotation tool that shows who speaks, what they feel and what is on screen. Free and open source, by Dr Jihed Jabnoun.">
+<meta property="og:title" content="Video breakdown"><meta property="og:description" content="A video player that knows who is speaking, what they feel and what is on screen."><meta property="og:image" content="https://jabnoun4070.github.io/video-breakdown/images/player.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--page:#171b2a;--panel:#20263a;--line:#3b445f;--text:#eef1f8;--soft:#aab3ca;--ice:#cfe0ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:17px/1.6 Archivo,"Segoe UI",system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:0 24px 72px;display:grid;gap:84px}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:clamp(40px,5.2vw,68px);line-height:1;font-weight:750;font-stretch:112%;letter-spacing:-.015em}
+h2{font-size:clamp(26px,2.6vw,34px);line-height:1.15;font-weight:700;font-stretch:108%;margin-bottom:26px}
+h3{font-size:20px;line-height:1.3;font-weight:650}
+a{color:var(--ice);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.soft{color:var(--soft)}
+.go{display:inline-block;background:var(--ice);color:#171b2a;font-weight:650;text-decoration:none;border-radius:6px;padding:11px 20px}
+.go:hover{background:#fff}
+.links{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
+#top{display:grid;grid-template-columns:minmax(300px,4fr) 8fr;gap:44px;align-items:center;padding-top:56px}
+#top p{margin-top:20px;max-width:36ch}
+figure{margin:0}
+figcaption{color:var(--soft);font-size:14px;margin-top:10px}
+#live{position:relative;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}
+#live iframe{border:0;width:100%;height:100%;display:block}
+#live a{position:absolute;inset:0}
+.example{display:grid;grid-template-columns:7fr 5fr;gap:14px 40px;align-items:center;padding:30px 0;border-top:1px solid var(--line)}
+.example:last-child{border-bottom:1px solid var(--line)}
+.example img{width:100%;height:auto;display:block;border-radius:6px}
+.example p{margin-top:12px}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}
+dt{font-weight:650}dd{color:var(--soft)}
+#ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+#ways p{margin:8px 0 14px;color:var(--soft)}
+#maker{background:var(--panel);margin:0 calc(50% - 50vw);padding:60px calc(50vw - 50%)}
+#maker>div{display:grid;grid-template-columns:5fr 7fr;gap:30px 48px}
+#maker table{border-collapse:collapse;width:100%}
+#maker th,#maker td{text-align:left;font-weight:400;padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+#maker th{color:var(--soft);width:130px}
+footer{font-size:14px;color:var(--soft)}footer p+p{margin-top:8px}
+@media(max-width:860px){main{gap:60px;padding:0 18px 48px}#top{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:0}#top figure{order:-1;margin:0 -18px}#live{border-radius:0}figcaption{padding:0 18px}.example,dl,#ways,#maker>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body><main>
+<section id="top">
+  <div>
+    <h1>Video breakdown</h1>
+    <p>A video player that knows who is speaking, what they feel and what is on screen. You can search it, translate it, correct it and export it.</p>
+    <div class="links"><a class="go" href="cdc/">Open the demo</a><a href="https://github.com/jabnoun4070/video-breakdown">Code on GitHub</a></div>
+    <p class="soft">Made by <a href="#contact">Dr Jihed Jabnoun</a></p>
+  </div>
+  <figure><div id="live"><iframe src="cdc/#stage" title="The player at work on an interview" tabindex="-1"></iframe><a href="cdc/" aria-label="Open the demo"></a></div>
+  <figcaption>Not a drawing: the names, the speaker, the objects and the emotion come from the tool.</figcaption></figure>
+</section>
+
+<section id="examples">
+  <h2>Two finished examples</h2>
+  <article class="example"><a href="cdc/"><img src="images/player.png" width="1440" height="940" alt="The player on an interview, with the transcript beside the video and a timeline under it"></a>
+    <div><h3><a href="cdc/">An interview, 2 minutes</a></h3><p>Two doctors talk about public health. The tool read their names from the captions, linked each face to its voice, and gave all 28 sentences to the right person.</p><p class="soft">Video: CDC, public domain</p></div></article>
+  <article class="example"><a href="tears-of-steel/"><img src="images/film.png" width="1440" height="940" loading="lazy" alt="The player on the short film Tears of Steel, with its scenes and chapters beside the video"></a>
+    <div><h3><a href="tears-of-steel/">A science fiction film, 12 minutes</a></h3><p>Much harder: explosions, music, robots, fast cuts and people who speak off screen. It finds the scenes, the gunshots and most faces, and it still confuses some voices.</p><p class="soft">Tears of Steel, (CC) Blender Foundation | mango.blender.org</p></div></article>
+</section>
+
+<section>
+  <h2>What it does</h2>
+  <dl>
+    <div><dt>Who speaks</dt><dd>It recognises a face after every camera cut and reads lips to match it with a voice.</dd></div>
+    <div><dt>What they feel</dt><dd>Emotion from the words, the voice and the face. Switch between models and see the labels change.</dd></div>
+    <div><dt>What is on screen</dt><dd>365 kinds of objects and the text on screen, each with the moments it is visible.</dd></div>
+    <div><dt>What you hear</dt><dd>Laughs, coughs, doors, gunshots and music, placed inside the transcript.</dd></div>
+    <div><dt>What happens</dt><dd>Scenes, chapters, a summary and key moments, written by a vision-language model.</dd></div>
+    <div><dt>In your language</dt><dd>Subtitles in 16 other languages, alone or with the original.</dd></div>
+    <div><dt>For research</dt><dd>Correct each line from the keyboard, see which model agrees with you, and export to CSV, ELAN or SRT.</dd></div>
+    <div><dt>Ask</dt><dd>Put a question about the video, or about the moment you are watching. Needs a graphics card.</dd></div>
+  </dl>
+</section>
+
+<section>
+  <h2>Use it on your own video</h2>
+  <div id="ways">
+    <div><h3>In Google Colab</h3><p>Nothing to install. You need a Google account and a free Hugging Face token. A free graphics card is enough.</p><a href="https://colab.research.google.com/github/jabnoun4070/video-breakdown/blob/main/notebooks/video_breakdown_colab.ipynb">Open in Colab</a></div>
+    <div><h3>On your computer</h3><p>The full web interface, and your videos stay with you. An NVIDIA graphics card is strongly recommended.</p><a href="https://github.com/jabnoun4070/video-breakdown#run-it-on-your-computer">How to install it</a></div>
+    <div><h3>In your own code</h3><p>Python, under the MIT licence. Some of the models it downloads have their own, stricter licences.</p><a href="https://github.com/jabnoun4070/video-breakdown">Read the code</a></div>
+  </div>
+</section>
+
+<section id="maker"><div id="contact">
+  <div><h2 style="margin-bottom:14px">Dr Jihed Jabnoun</h2><p>Researcher and lecturer in computer science. I work on emotion recognition from text, speech and faces.</p><p class="soft" style="margin-top:14px">Laboratory RLANTS, Faculty of Sciences of Monastir<br>University of Monastir, Tunisia</p></div>
+  <table>
+    <tr><th scope="row">Email</th><td><a href="mailto:jihed.jabnoun@fsm.u-monastir.tn">jihed.jabnoun@fsm.u-monastir.tn</a></td></tr>
+    <tr><th scope="row">GitHub</th><td><a href="https://github.com/jabnoun4070">jabnoun4070</a></td></tr>
+    <tr><th scope="row">Hugging Face</th><td><a href="https://huggingface.co/jihedjabnoun">jihedjabnoun</a></td></tr>
+    <tr><th scope="row">ORCID</th><td><a href="https://orcid.org/0000-0002-7546-9167">0000-0002-7546-9167</a></td></tr>
+  </table>
+</div></section>
+
+<footer><p>Everything the tool writes is a guess made by models and can be wrong. Emotion recognition reads expressions, not feelings: do not use it to judge, hire or monitor people.</p></footer>
+</main></body></html>
